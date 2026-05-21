@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherZone.ru - Выбор версии макета</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #000000;
+            background-image: url(assets/images/black.png);
+            color: #cccccc;
+            line-height: 1.5;
+            font-size: 14px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .nav-container {
+            width: 100%;
+            max-width: 500px;
+            background-color: #0a0a12;
+            border: 1px solid #1a2a3a;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+        }
+        .header {
+            background-image: url(assets/images/top.jpg);
+            background-size: cover;
+            background-position: center;
+            height: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            border-bottom: 1px solid #1a2a3a;
+        }
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(10, 10, 18, 0.6);
+        }
+        .site-title {
+            color: #ffffff;
+            font-size: 24px;
+            font-family: Georgia, serif;
+            text-shadow: 0 0 15px #0055ff;
+            position: relative;
+            z-index: 1;
+        }
+        .content {
+            padding: 30px;
+            text-align: center;
+        }
+        h2 {
+            font-family: Georgia, serif;
+            font-size: 18px;
+            color: #99bbdd;
+            margin-bottom: 10px;
+            font-weight: normal;
+        }
+        p {
+            color: #778899;
+            font-size: 13px;
+            margin-bottom: 25px;
+        }
+        .links-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .btn-link {
+            display: block;
+            padding: 14px 20px;
+            background-color: #0d1a2a;
+            border: 1px solid #1a3a5a;
+            border-radius: 6px;
+            color: #5599cc;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 15px;
+            transition: all 0.2s ease-in-out;
+            text-align: center;
+        }
+        .btn-link:hover {
+            background-color: #12253f;
+            border-color: #225588;
+            color: #88ccff;
+            box-shadow: 0 0 10px rgba(0, 85, 255, 0.2);
+        }
+        .footer {
+            padding: 15px;
+            background-color: #06060c;
+            border-top: 1px solid #14202e;
+            text-align: center;
+            font-size: 11px;
+            color: #555577;
+        }
+    </style>
+</head>
+<body>
+    <div class="nav-container">
+        <div class="header">
+            <span class="site-title">WeatherZone.ru</span>
+        </div>
+        <div class="content">
+            <h2>Лабораторная работа</h2>
+            <p>Выберите вариант реализации макета для просмотра:</p>
+            <div class="links-list">
+                <a href="index_flex.html" class="btn-link">Вариант 1: Макет на Flexbox</a>
+                <a href="index_grid.html" class="btn-link">Вариант 2: Макет на CSS Grid</a>
+            </div>
+        </div>
+        <div class="footer">
+            © WeatherZone.ru 2026 | Стартовая страница-навигатор
+        </div>
+    </div>
+</body>
+</html>
